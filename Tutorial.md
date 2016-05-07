@@ -33,13 +33,14 @@ We use OpenOCD to flash the build firmware onto the device
 # Firmware template
 We have prepared a firmware template for the discovery board with a lot of pre-configured peripherals to test out everything. In order to obtain all the files, you need a GitHub account and be member of the @tum-phoenix organization. If you do not yet have an account, please register and send is your username.
 
-## Clone template
-
+# Get template
     git clone https://github.com/tum-phoenix/firmware-template-discoveryf4.git firmware_test
     cd firmware_test
     git branch my_firmware
     git checkout my_firmware
     git submodule update --init
+
+Please enter your GitHub username and password when asked.
 
 ## Build firmware
 
