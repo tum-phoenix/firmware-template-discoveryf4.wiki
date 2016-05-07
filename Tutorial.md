@@ -6,6 +6,7 @@ In order to follow this tutorial you should have a somewhat recent version of ei
 # Tool Installation
 ## Compiler Toolchain
 We use the [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded/) compiler toolchain, which is the standard toolchain for ARM development
+
 **Ubuntu**
 
     sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
@@ -14,6 +15,7 @@ We use the [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded/) compiler 
     sudo apt-get install git cmake build-essential
 
 **Mac OS X**
+
 If you haven't installed [Homebrew](http://brew.sh) yet, then please do so now. It will help you alot installing all kinds of tools you use constantly.
 
     brew install https://github.com/nitsky/homebrew-stm32/raw/master/arm-none-eabi-gcc.rb
