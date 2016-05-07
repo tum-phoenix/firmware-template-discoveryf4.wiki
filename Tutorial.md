@@ -11,8 +11,8 @@ We use the [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded/) compiler 
 
     sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
     sudo apt-get update
+    sudo apt-get install git make cmake build-essential    
     sudo apt-get install gcc-arm-embedded
-    sudo apt-get install git cmake build-essential
 
 **Mac OS X**
 
@@ -90,3 +90,11 @@ Press the black button in order to ensure that the device is resetted and boots 
 
 ## LEDs
 
+First, we want to flash one of the LEDs on the board to check whether the board is alive (we call that a heartbeat).
+An LED device has already been configured for all 4 Leds, named `red`, `green`, `blue` and `orange`.
+
+Go to the file `core/src/core.cpp` and write the following where `// TODO: INSERT YOUR CODE HERE` is written:
+
+    red.toggle();
+
+Re-compile using make and then flash again.
